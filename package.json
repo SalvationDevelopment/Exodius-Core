@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/SalvationDevelopment/Exodius-Core#readme",
   "dependencies": {
-    "fengari": "^0.1.4"
+    "fengari": "^0.1.5"
   }
 }
